@@ -879,3 +879,125 @@ a {
         transition: none;
     }
 }
+
+
+/* SHOP PRODUCTS SECTION */
+
+.shop-products {
+    margin-top: 85px;
+}
+
+/* SHOP TOOLBAR */
+
+.shop-toolbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    flex-wrap: wrap;
+    padding-bottom: 22px;
+    margin-bottom: 30px;
+    border-bottom: 1px solid #CFC7BA;
+}
+
+.shop-toolbar span {
+    color: #706B61;
+    font-size: 12px;
+    letter-spacing: 1px;
+}
+
+.shop-toolbar select {
+    background: transparent;
+    color: #292720;
+    border: 1px solid #CFC7BA;
+    padding: 12px 15px;
+    font-size: 12px;
+    cursor: pointer;
+    outline: none;
+}
+
+.shop-toolbar select:focus {
+    border-color: #292720;
+}
+
+/* PRODUCT GRID */
+
+.shop-product-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 35px 20px;
+}
+
+/* PRODUCT CARD */
+
+.shop-product-card {
+    min-width: 0;
+    cursor: pointer;
+}
+
+.shop-product-card img {
+    width: 100%;
+    aspect-ratio: 3 / 4;
+    object-fit: cover;
+    display: block;
+    background: #DCD5C9;
+    transition: transform 0.4s ease;
+}
+
+.shop-product-card {
+    overflow: hidden;
+}
+
+.shop-product-card:hover img {
+    transform: scale(1.04);
+}
+
+.shop-product-card h3 {
+    color: #292720;
+    font-size: 14px;
+    font-weight: 500;
+    margin-top: 15px;
+}
+
+.shop-product-card p {
+    color: #706B61;
+    font-size: 13px;
+    margin-top: 7px;
+}
+
+/* MOBILE RESPONSIVE */
+
+@media (max-width: 768px) {
+    .shop-products {
+        margin-top: 55px;
+    }
+
+    .shop-product-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 28px 12px;
+    }
+
+    .shop-toolbar {
+        gap: 12px;
+    }
+
+    .shop-toolbar select {
+        padding: 10px;
+        font-size: 11px;
+    }
+
+    .shop-product-card h3 {
+        font-size: 12px;
+    }
+
+    .shop-product-card p {
+        font-size: 12px;
+    }
+}
+
+/* REDUCED MOTION */
+@media (prefers-reduced-motion: reduce) {
+    .shop-product-card img {
+        transition: none;
+    }
+}
